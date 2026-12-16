@@ -1,0 +1,1 @@
+const r={tbtc:75n,administration:25n};function a(n,t=r.tbtc){if(t<0n)throw Error("Taux négatif");return n<0n?-a(-n,t):(n*t+50n)/100n}function i(n){const t=n<0n?-n:n;return(n<0n?"−":"")+String(t/100n).replace(/\B(?=(\d{3})+(?!\d))/g," ")+","+String(t%100n).padStart(2,"0")+" CHF"}export{i as c,a as p,r as t};
